@@ -6,7 +6,7 @@ import static org.junit.jupiter.api.Assertions.*;
 class HelloWorldTest {
   @Test
   void itHasAGreeting() {
-    HelloWorld HelloWorld = new HelloWorld();
-    assertNotNull(helloWorld.getGreeting(), "Hello World!");
+    HelloWorld helloWorld = new HelloWorld();
+    assertNotNull(helloWorld.getGreeting());
   }
 }
